@@ -1,9 +1,8 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img alt="Amirul Mamat, software and DevOps engineer in Kuala Lumpur" src="assets/banner-light.svg" width="100%">
-</picture>
+# Amirul Mamat
 
-I'm Amirul Mamat, a software and DevOps engineer in Kuala Lumpur. I build campus apps, connect the data behind them, and keep the production services underneath running.
+Thoughtful code. Reliable systems.
+
+I'm Amirul Mamat, a software and DevOps engineer at Universiti Malaya in Kuala Lumpur. I build campus apps, connect the data behind them, and keep the production services underneath running.
 
 ### Selected work
 
