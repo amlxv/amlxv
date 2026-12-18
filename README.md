@@ -15,10 +15,3 @@ I'm Amirul Mamat, a software and DevOps engineer in Kuala Lumpur. I build campus
 **Daily tools:** Laravel, Go, Rust, Flutter, Kubernetes, GitLab CI, ArgoCD, Grafana, Prometheus, Loki
 
 **Say hi:** [amlxv.com](https://amlxv.com) · [LinkedIn](https://linkedin.com/in/amlxv) · [Résumé](https://amlxv.com/resume/)
-
-<div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/amlxv/amlxv/output/github-contribution-grid-snake-dark.svg">
-  <img alt="Contribution graph with a snake eating the squares" src="https://raw.githubusercontent.com/amlxv/amlxv/output/github-contribution-grid-snake.svg">
-</picture>
-</div>
