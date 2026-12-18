@@ -1,9 +1,9 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img alt="Muhammad Amirul, software and DevOps engineer in Kuala Lumpur" src="assets/banner-light.svg" width="100%">
+  <img alt="Amirul Mamat, software and DevOps engineer in Kuala Lumpur" src="assets/banner-light.svg" width="100%">
 </picture>
 
-I build web and mobile apps, then run them on Kubernetes. Right now that means the campus platforms at Universiti Malaya, used by thousands of people every day.
+I'm Amirul Mamat, a software and DevOps engineer in Kuala Lumpur. I build web and mobile apps, then run them on Kubernetes. Right now that means the campus platforms at Universiti Malaya, used by thousands of people every day.
 
 I'm happiest when something I shipped is running in production and I can see why it works, or why it doesn't. Most of what I know came from fixing exactly that.
 
