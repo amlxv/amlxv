@@ -3,39 +3,13 @@
   <img alt="Muhammad Amirul, software and DevOps engineer in Kuala Lumpur" src="assets/banner-light.svg" width="100%">
 </picture>
 
-I build web and mobile platforms and run the Kubernetes infrastructure behind them. At Universiti Malaya I look after the campus apps used by thousands of people every day, from the UM Touch app to real-time bus tracking.
+I build web and mobile apps, then run them on Kubernetes. Right now that means the campus platforms at Universiti Malaya, used by thousands of people every day.
 
-I learn by shipping. Most of what I know about clusters, observability and APIs came from running them in production and fixing what broke.
+I'm happiest when something I shipped is running in production and I can see why it works, or why it doesn't. Most of what I know came from fixing exactly that.
 
-### What I do now
+**Daily tools:** Laravel, Go, Rust, Flutter, Kubernetes, GitLab CI, ArgoCD, Grafana, Prometheus, Loki
 
-- **Deliver:** CI/CD and containerized workloads on RKE2 with GitLab CI, ArgoCD, Rancher and Harbor. 10+ legacy services moved over.
-- **Connect:** central REST and microservice APIs that keep 10+ web and mobile apps in sync.
-- **Observe:** Grafana, Prometheus and Loki dashboards so the cause of an incident is found in minutes, not hours.
-- **Protect:** role-based access control and audit logs, so every admin action can be traced.
-
-### Tools I use
-
-| | |
-|---|---|
-| Languages | PHP, Go, Rust, Python, TypeScript, Dart, Bash, SQL |
-| Frameworks | Laravel (Octane), React, Vue, Flutter |
-| Infrastructure | Kubernetes, Docker, Helm, Kustomize, Nginx |
-| Pipelines | GitLab CI/CD, ArgoCD, Rancher, Harbor |
-| Observability | Prometheus, Grafana, Grafana Alloy, Loki, OpenTelemetry |
-| Data | MySQL, MariaDB, PostgreSQL, Redis |
-
-### Recognition
-
-- Excellent Service Award 2025, Universiti Malaya, given within my first year.
-- Silver Award 2024, Melaka International Intellectual Exposition, for a prototype that grew out of my final year project.
-- Bachelor of Computer Science (Hons.), Universiti Teknologi MARA, 3.65 CGPA, with the Vice Chancellor's Award and Best Final Year Project Report.
-
-### Find me
-
-[amlxv.com](https://amlxv.com) · [LinkedIn](https://linkedin.com/in/amlxv)
-
-<br>
+**Say hi:** [amlxv.com](https://amlxv.com) · [LinkedIn](https://linkedin.com/in/amlxv)
 
 <div align="center">
 <picture>
