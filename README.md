@@ -1,13 +1,17 @@
-# ~/amlxv
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img alt="Amirul Mamat, software and DevOps engineer in Kuala Lumpur" src="assets/banner-light.svg" width="100%">
+</picture>
 
-A normal human turned lifelong learner. Driven by curiosity and a relentless passion for exploring new technologies, frameworks, and ideas. Always eager to improve, adapt, and create, whether that's building software, solving problems, or just geeking out over something interesting.
+I'm Amirul Mamat, a software and DevOps engineer in Kuala Lumpur. I build campus apps, connect the data behind them, and keep the production services underneath running.
 
-🎯 On a mission to become a well-rounded software engineer who not only writes clean code but also brings creativity, empathy, and a spark of innovation to every project.
+### Selected work
 
----
+- [Moving 10+ legacy services onto Kubernetes](https://amlxv.com/#project-infrastructure): CI/CD, GitOps and observability on RKE2.
+- [UM Touch](https://amlxv.com/#project-mobile): Universiti Malaya's app for thousands of campus users.
+- [Shared APIs and access](https://amlxv.com/#shared-apis): one API layer keeping 10+ web and mobile apps in sync.
+- [Independent Android apps](https://amlxv.com/#project-independent): two offline-first apps, designed and shipped solo.
 
-<div align="center">
+**Daily tools:** Laravel, Go, Rust, Flutter, Kubernetes, GitLab CI, ArgoCD, Grafana, Prometheus, Loki
 
-![Snake animation](https://github.com/amlxv/amlxv/blob/output/github-contribution-grid-snake.svg)
-
-</div>
+**Say hi:** [amlxv.com](https://amlxv.com) · [LinkedIn](https://linkedin.com/in/amlxv) · [Résumé](https://amlxv.com/resume/)
