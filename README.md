@@ -1,7 +1,5 @@
 # Amirul Mamat
 
-Thoughtful code. Reliable systems.
-
 I'm Amirul Mamat, a software and DevOps engineer at Universiti Malaya in Kuala Lumpur. I build campus apps, connect the data behind them, and keep the production services underneath running.
 
 ### Selected work
