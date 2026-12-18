@@ -10,6 +10,6 @@
   <line x1="84" y1="0" x2="84" y2="280" stroke="#FFCC00" stroke-width="2.5"/>
   <circle cx="40" cy="64" r="9" fill="#223559"/><circle cx="40" cy="160" r="9" fill="#223559"/><circle cx="40" cy="256" r="9" fill="#223559"/>
   <text x="120" y="150" font-family="'Iowan Old Style','Palatino Linotype',Palatino,Georgia,serif" font-size="92" font-weight="700" letter-spacing="-2" fill="#F7F5F0">Amirul Mamat</text>
-  <text x="124" y="204" font-family="'Iowan Old Style','Palatino Linotype',Palatino,Georgia,serif" font-size="28" font-style="italic" fill="#A9B6D3">Software &amp; DevOps engineer. Still learning, in public.</text>
+  <text x="124" y="204" font-family="'Iowan Old Style','Palatino Linotype',Palatino,Georgia,serif" font-size="28" font-style="italic" fill="#A9B6D3">Thoughtful code. Reliable systems.</text>
   <text x="124" y="248" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18" fill="#A9B6D3">Kuala Lumpur, Malaysia</text>
 </svg>
